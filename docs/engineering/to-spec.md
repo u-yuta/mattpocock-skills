@@ -5,7 +5,7 @@
 It does not interview you. When you reach for it, the deciding is already done. So it synthesises what is known (from the thread, the codebase, your `GLOSSARY.md` and ADRs) and does not start a new round of questions. The spec records decisions you already made. It is not a place to make new ones.
 
 
-The spec follows the language you are using; configured tracker labels and structural syntax remain exact.
+The spec follows the language you are using; configured tracker labels and structural syntax remain exact. It describes expected behaviour directly and sizes the user stories to the agreed requirements. Current facts, implementation scope, lasting constraints, and open questions stay distinct. Constraints are grounded in agreed decisions or conditions needed to prevent a concrete implementation error.
 
 ## When to reach for it
 
@@ -51,7 +51,7 @@ Often you should. The spec is worth its step only on multi-session work. Its val
 Give it the main map issue, `/to-spec #<map_issue>`, not the individual decision tickets. [wayfinder](https://aihero.dev/skills-wayfinder) produces decisions spread across a map, not deliverables. `to-spec` collapses them into one document you can build from. If you loop the map straight into `/implement`, you lose that step.
 
 **Is the spec for me to review, or is it just for the agent?**
-Mostly for the agent, and it reads that way: complete, dense, and full of references. Read the seams and the out-of-scope section. In those two places, a wrong decision is cheapest to catch now and most expensive to find later. People do complain about reading the whole thing, and there is no summary mode. But if the spec surprises you, the grilling was too shallow; the spec is not too long.
+Mostly for the agent, and it reads that way: complete, dense, and full of references. Read the seams and any agreed scope boundaries. In those two places, a wrong decision is cheapest to catch now and most expensive to find later. People do complain about reading the whole thing, and there is no summary mode. But if the spec surprises you, the grilling was too shallow; the spec is not too long.
 
 **Do I keep the spec frozen once tickets start, or let the agent rewrite it?**
 Nothing keeps it in sync. In practice it is a snapshot of what you knew at that moment, and it goes out of date the first time implementation teaches you something. Treat it as disposable after the work ships. Your `GLOSSARY.md` and ADRs are the files meant to last. If you learn something during implementation that should last, put it there, not in an edited spec.
@@ -71,7 +71,8 @@ A tracker issue may not return a very large spec in full, and there is no local 
 - It shows you the seams before it writes, and proposes as few as it can.
 - It uses your project's nouns, not generic product-management boilerplate.
 - You remember making every decision in it. It invented nothing to fill a section.
-- The out-of-scope section lists real things. The things you refused are usually the most useful lines on the page.
+- Any out-of-scope section records explicit, relevant scope decisions and makes their duration clear.
+- The user stories match the agreed feature, and expected outcomes are easy to identify.
 
 ## Where it fits
 

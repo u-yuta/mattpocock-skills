@@ -8,6 +8,13 @@ This skill takes the current conversation context and codebase understanding and
 
 The issue tracker and triage label vocabulary should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`.
 
+## Writing principles
+
+- Describe expected behaviour directly: what happens and what outcome it produces.
+- Ground constraints in agreed decisions or conditions needed to prevent a concrete implementation error.
+- Distinguish current facts, this implementation's scope, lasting constraints, and open questions.
+- Match the detail to the agreed requirements, carrying forward the information needed for implementation and verification.
+
 ## Process
 
 1. Explore the repo to understand the current state of the codebase, if you haven't already. Use the project's domain glossary vocabulary throughout the spec, and respect any ADRs in the area you're touching.
@@ -30,7 +37,7 @@ The solution to the problem, from the user's perspective.
 
 ## User Stories
 
-A LONG, numbered list of user stories. Each user story should be in the format of:
+A numbered list of user stories covering the agreed requirements. Each user story should be in the format of:
 
 1. As an <actor>, I want a <feature>, so that <benefit>
 
@@ -38,7 +45,7 @@ A LONG, numbered list of user stories. Each user story should be in the format o
 1. As a mobile bank customer, I want to see balance on my accounts, so that I can make better informed decisions about my spending
 </user-story-example>
 
-This list of user stories should be extremely extensive and cover all aspects of the feature.
+Size the list to the agreed feature and its user-visible outcomes.
 
 ## Implementation Decisions
 
@@ -66,7 +73,7 @@ A list of testing decisions that were made. Include:
 
 ## Out of Scope
 
-A description of the things that are out of scope for this spec.
+Include this section when explicit scope decisions are relevant to implementing the feature. Describe those agreed boundaries and identify whether they apply to this implementation or are lasting constraints. Otherwise, omit this section.
 
 ## Further Notes
 

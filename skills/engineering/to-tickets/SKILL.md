@@ -10,6 +10,13 @@ Break a plan, spec, or conversation into a set of **tickets**: tracer-bullet ver
 
 The issue tracker and triage label vocabulary should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`.
 
+## Writing principles
+
+- Describe expected behaviour directly: what happens and what outcome it produces.
+- Ground constraints in agreed decisions or conditions needed to prevent a concrete implementation error.
+- Distinguish current facts, this implementation's scope, lasting constraints, and open questions.
+- Match the detail to the agreed requirements, carrying forward the information needed for implementation and verification.
+
 ## Process
 
 ### 1. Gather context

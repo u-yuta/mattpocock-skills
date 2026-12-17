@@ -5,7 +5,7 @@
 Every ticket is a **tracer bullet**: a narrow but complete path through every layer of the change (schema, API, UI, tests) that you can demo on its own as soon as it lands. This is what makes the skill different from the obvious way to split work, which is to cut one layer at a time and integrate at the end. It also sizes each ticket to fit in a single fresh [context window](https://www.aihero.dev/ai-coding-dictionary/context-window), because a [session](https://www.aihero.dev/ai-coding-dictionary/session) that has never seen your spec will pick the ticket up.
 
 
-Ticket prose follows the language you are using; configured tracker labels and machine-parsed fields remain exact.
+Ticket prose follows the language you are using; configured tracker labels and machine-parsed fields remain exact. Each ticket describes expected behaviour directly and carries the agreed information needed to implement and verify its slice. Current facts, implementation scope, lasting constraints, and open questions stay distinct. Constraints are grounded in agreed decisions or conditions needed to prevent a concrete implementation error.
 
 ## When to reach for it
 
